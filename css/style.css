@@ -9756,3 +9756,8 @@ textarea.form-control {
   100% {
     stroke-dasharray: 89, 200;
     stroke-dashoffset: -136px; } }
+
+/* Phones: the About photo is a background image, so it needs its own height */
+@media (max-width: 767.98px) {
+  .ftco-about .img-about {
+    min-height: 380px; } }
